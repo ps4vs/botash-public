@@ -1,0 +1,16 @@
+build/
+*.o
+*.d
+polybot
+config/*.json
+*.env
+.env
+*private_key*
+*api_key*
+*secret*
+*.log
+logs/
+backtest_data/
+backtest_results/
+TEACHING_METHODOLOGY.md
+.claude/
